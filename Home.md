@@ -1,4 +1,4 @@
-###Welcome to the gentoo-switch_overlay wiki!
+# Welcome to the gentoo-switch_overlay wiki!
 
 This overlay is designed to build required packages to install Gentoo Linux(And its derivitives) on the Nintendo Switch using L4t Switchroot kernel, and proprietary Nvidia drivers.
 
